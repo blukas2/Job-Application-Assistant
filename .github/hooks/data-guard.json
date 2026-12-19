@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "windows": ".github\\hooks\\run_guard.cmd",
+        "command": "python .github/hooks/data_guard.py",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

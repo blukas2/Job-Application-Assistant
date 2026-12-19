@@ -1,0 +1,4 @@
+config/*.local.json
+.github/hooks/guard.log
+__pycache__/
+.pytest_cache/
