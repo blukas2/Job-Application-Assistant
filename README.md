@@ -26,7 +26,7 @@ Data/
     └── outputs/                    read/write
 ```
 
-Each subfolder of `Job-Applications/` is a **separate application** (one company/role). Add a new folder per application. Agents work on one application at a time, ask which one you mean, and never read or reuse another application's files. Only `Profile/` is shared. Status is kept per application in its own `outputs/status.md`.
+Each subfolder of `Job-Applications/` is a **separate application** (one company/role). Add a new folder per application. Agents work on one application at a time, ask which one you mean, and never read or reuse another application's files. Only `Profile/` is shared. Exception: if you name several applications and ask to compare them (fit, salary), the Job Assistant researches each in parallel with separate subagents and answers in chat only; nothing cross-application is written to files. Status is kept per application in its own `outputs/status.md`.
 
 ## Setup
 
