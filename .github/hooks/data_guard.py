@@ -190,6 +190,11 @@ def decide(payload, cfg):
     if name in SHELL_TOOLS:
         text = " ".join(_strings_under(args)).lower().replace("/", "\\")
         root = cfg["root"]
+        if "export_cv_pdf" in text:
+            return {
+                "permissionDecision": "ask",
+                "permissionDecisionReason": "CV PDF export writes outputs/cv/cv-tailored.pdf; confirm you asked for it.",
+            }
         if "job-applications" in text or (root and _norm(root).replace("/", "\\") in text):
             return {
                 "permissionDecision": "ask",

@@ -1,0 +1,61 @@
+/* ATS-safe CV: single column, plain text, no images, no header/footer text. */
+@page {
+  size: A4;
+  margin: 15mm 18mm;
+}
+
+html {
+  color: #000;
+  background: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: Calibri, Arial, Helvetica, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.35;
+}
+
+h1 {
+  margin: 0 0 4pt;
+  font-size: 20pt;
+  line-height: 1.15;
+}
+
+h2 {
+  margin: 12pt 0 4pt;
+  padding-bottom: 2pt;
+  border-bottom: 1px solid #1f3a5f;
+  font-size: 12pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+h3 {
+  margin: 8pt 0 2pt;
+  font-size: 10.5pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 4pt;
+}
+
+ul, ol {
+  margin: 2pt 0 4pt;
+  padding-left: 16pt;
+}
+
+li {
+  margin: 0 0 1.5pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
+}

@@ -114,6 +114,13 @@ def test_shell_asks_when_touching_data(data):
     assert call("powershell", {"command": "git status"}, data) == "allow"
 
 
+def test_shell_asks_for_cv_export_with_bare_job_name(data):
+    cmd = "conda run -n job_assistant python tools\\export_cv_pdf.py \"Acme\""
+    assert call("powershell", {"command": cmd}, data) == "ask"
+    assert call("powershell", {"command": cmd + " --check"}, data) == "ask"
+    assert call("bash", {"command": "python tools/export_cv_pdf.py Acme"}, data) == "ask"
+
+
 def test_json_string_args(data):
     args = json.dumps({"path": str(data / "Profile" / "x.md")})
     assert call("edit", args, data) == "deny"

@@ -4,3 +4,7 @@ channels:
 dependencies:
   - python=3.14
   - pytest
+  - pip
+  - pip:
+      - playwright
+      - markdown
